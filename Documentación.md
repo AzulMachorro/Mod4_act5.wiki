@@ -11,4 +11,5 @@ Se llama a la función main y seguido de esto se inicializa todo lo antes creado
 Se genera el loop del main y se crea un handle  para terminar el juego. Por ultimo se llama la función main para ejecutar el programa.
 
 Icono en escritorio
+
 Para crear el icono en el escritorio fueron necesarias unas lineas de código que asignan la imagen a usar en el icono, se especifica en donde es que se tiene que colocar y en otras lineas es en donde indicamos que acciones son las que debe realizar dicho icono, esto nos lleva al código de python en donde se localizan nuestras instrucciones del juego para que al presionar el icono creado, se corra e inicie el juego.
